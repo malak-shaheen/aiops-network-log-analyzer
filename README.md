@@ -31,4 +31,20 @@ aiops_analyzer/
 
 ### 2. Pull the local LLM
 ```bash
-ollama pull qwen2.5:7b
+ollama pull qwen2.5:7b 
+```
+### 3. Install dependencies
+```bash
+git clone https://github.com/malak-shaheen/aiops-network-log-analyzer.git
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
+### 4. Run the API server
+```bash
+uvicorn main:app --reload
+```
+### 5. Test via Swagger UI
+```text
+Open http://127.0.0.1:8000/docs in your browser to inspect the endpoints and send a sample Huawei VRP log payload.
+```
