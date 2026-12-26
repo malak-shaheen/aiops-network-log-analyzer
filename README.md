@@ -22,3 +22,13 @@ aiops_analyzer/
 ├── schemas.py         # Pydantic request/response schemas
 ├── requirements.txt   # Pinned Python dependencies
 └── .gitignore         # Excludes local venv and cache files
+```
+## Quickstart
+
+### 1. Prerequisites
+- Python 3.10+
+- [Ollama](https://ollama.com/) installed locally
+
+### 2. Pull the local LLM
+```bash
+ollama pull qwen2.5:7b
